@@ -7,7 +7,30 @@
 | hashedPassword | string | not null |
 | profileUrl | string | |
 
-* `user_id` references `users` table
-* `category_id` references `categories` table
-* `sub_category_id` references `sub_categories` table
-* `country_id` references `countries` table
+## `decks`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| title | string(30) | not null |
+| public | boolean | not null |
+| creatorId | int | not null |
+| folderId | int | |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+
+* `creatorId` references `users` table
+* `folderId` references `folders` table
+
+## `cards`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| front | text | not null |
+| back | text | not null |
+| imageUrl | string(2056)?? | |
+| audioUrl | string(2056)?? | |
+| deckId | int | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+
+* `deckId` references `decks` table
