@@ -10,7 +10,10 @@
 * Users can create flashcards within a deck.
 * Users can edit and delete their flashcards.
 * Users can view the cards to quiz themselves:
-  - Test
+  - Read the front content of a card
+  - Think of the answer
+  - Flip the card to check the answer
+  - Click a button to indicate how well user answered
 
 3. Reviews
 4. Search
