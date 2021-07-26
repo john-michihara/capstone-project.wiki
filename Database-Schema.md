@@ -36,8 +36,8 @@
 | id | integer | not null, primary key |
 | front | text | not null |
 | back | text | not null |
-| imageUrl | string(2048)?? | |
-| audioUrl | string(2048)?? | |
+| imageUrl | string(2048) | |
+| audioUrl | string(2048) | |
 | deckId | int | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
