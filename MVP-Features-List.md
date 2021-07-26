@@ -31,8 +31,11 @@
 * Users can search for public decks by title and description.
 * Users can click decks from search result to be redirected to deck's page.
 
-## Potential Features
+## Bonus Features
 
 ### Folders
 * Users can create folders to organize their decks.
 * Users can view, edit, and delete folders.
+
+### Language Switch
+* Users can click a button to change the site's language to Japanese.
