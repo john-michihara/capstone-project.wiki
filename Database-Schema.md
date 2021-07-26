@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | title | string(60) | not null |
-| userId | int | not null |
+| userId | integer | not null |
 
 * `userId` references `users` table
 
@@ -22,13 +22,23 @@
 | id | integer | not null, primary key |
 | title | string(60) | not null |
 | public | boolean | not null |
-| creatorId | int | not null |
-| folderId | int | |
+| creatorId | integer | not null |
+| folderId | integer | |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
 * `creatorId` references `users` table
 * `folderId` references `folders` table
+
+## `sharedDecks`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| deckId | integer | not null |
+
+* `userId` references `users` table
+* `deckId` references `decks` table
 
 ## `cards`
 | column name | data type | details |
@@ -38,7 +48,7 @@
 | back | text | not null |
 | imageUrl | string(2048) | |
 | audioUrl | string(2048) | |
-| deckId | int | not null |
+| deckId | integer | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
