@@ -15,6 +15,11 @@
   - Flip the card to check the answer
   - Click a button to indicate how well user answered
 
-3. Reviews
+## 3. Reviews
+
+* Users can give a rating (1 - 5) for public decks.
+* Users can view current ratings for public decks.
+* Users can edit and delete their reviews.
+
 4. Search
 5. Folders
