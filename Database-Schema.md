@@ -7,11 +7,20 @@
 | hashedPassword | string | not null |
 | profileUrl | string | |
 
+## `folders`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| title | string(60) | not null |
+| userId | int | not null |
+
+* `userId` references `users` table
+
 ## `decks`
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| title | string(30) | not null |
+| title | string(60) | not null |
 | public | boolean | not null |
 | creatorId | int | not null |
 | folderId | int | |
@@ -27,8 +36,8 @@
 | id | integer | not null, primary key |
 | front | text | not null |
 | back | text | not null |
-| imageUrl | string(2056)?? | |
-| audioUrl | string(2056)?? | |
+| imageUrl | string(2048)?? | |
+| audioUrl | string(2048)?? | |
 | deckId | int | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
