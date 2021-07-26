@@ -1,4 +1,4 @@
-** 1. Decks
+## 1. Decks
 
 * Users can create decks to hold flashcards.
 * Users can edit and delete their decks.
