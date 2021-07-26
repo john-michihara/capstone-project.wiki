@@ -53,3 +53,14 @@
 | updatedAt | timestamp | not null |
 
 * `deckId` references `decks` table
+
+## `ratings`
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| deckId | integer | not null |
+| rating | integer | not null |
+
+* `userId` references `users` table
+* `deckId` references `decks` table
