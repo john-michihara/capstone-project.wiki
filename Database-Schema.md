@@ -30,7 +30,7 @@
 * `creatorId` references `users` table
 * `folderId` references `folders` table
 
-## `sharedDecks`
+## `collection`
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
