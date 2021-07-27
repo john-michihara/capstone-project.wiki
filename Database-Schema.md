@@ -1,3 +1,5 @@
+![Database Schema with dbdiagram.io](https://i.ibb.co/FqXY2fj/Flashcard-App.png)
+
 ## `users`
 | column name | data type | details |
 | --- | --- | --- |
