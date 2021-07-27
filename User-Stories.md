@@ -15,7 +15,7 @@
 
 ## Decks
 
-###As a user, I can create decks so that I can organize my flashcards.
+### As a user, I can create decks so that I can organize my flashcards.
 * There is a button in the navigation bar that creates a deck
 * There are fields to give the newly created deck a title and description
 * There is an option to make the deck visible to all users
@@ -26,10 +26,14 @@
 * There is a prompt to verify if the user would like to proceed with the deletion
 
 ### As a user, I can view decks created by others so that I can add the decks to my collection.
+* There is a page (or search result page) to view public decks
+* There is a button that allows the user to add the public deck to their personal collection
+* Decks that are marked private will not be shown on the public decks page
+
+### As a user, I can view the decks I have created and also decks that I have added to my collection.
 * 
 
-Users can view decks created by other users that are marked 'viewable.'
-Users can view decks they have created and viewable decks they have added to their collection.
+
 3. Flashcards
 Users can create flashcards within a deck.
 Users can edit and delete their flashcards.
