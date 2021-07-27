@@ -18,8 +18,8 @@
 * There are fields to give the newly created deck a title and description
 * There is an option to make the deck visible to all users
 ### As a user, I can edit or delete my decks.
-* There is an edit button that allows the user to change a deck's details
-* There is a delete button that deletes a user's deck and contained flashcards
+* There is an edit button on `/decks/:id` that allows the user to change a deck's details
+* There is a delete button on `/decks/:id` that deletes a user's deck and contained flashcards
 * There is a prompt to verify if the user would like to proceed with the deletion
 ### As a user, I can view decks created by others so that I can add the decks to my collection.
 * There is a page (or search result page) to view public decks
