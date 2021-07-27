@@ -15,7 +15,7 @@
 * Users can create flashcards within a deck.
 * Users can edit and delete their flashcards.
 * Users can view all of the cards in their decks.
-* Users can view the cards to quiz themselves:
+* Users can use a "quiz mode" to view the cards one by one:
   - Read the front content of a card
   - Think of the answer
   - Flip the card to check the answer
