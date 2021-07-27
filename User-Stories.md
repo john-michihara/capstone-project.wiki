@@ -1,8 +1,8 @@
 ## User Accounts
 
 As a user, I can sign up for an account so that I can access the site's features.
-* There is a sign up form with inputs for email and password
-* There are fields to confirm email and password to make sure the user types in the correct information
+* There is a sign up form with fields for email and password that are clearly labelled
+* There are fields to confirm the inputted email and password to make sure the user's information is correct
 * There are error validations to inform the user of any issues with sign up
 
 As a user, I can log in to the site if I have an existing account.
@@ -13,10 +13,9 @@ As a user, I can log in to the site if I have an existing account.
 As a user, I can click a demo button so that I can access the site quickly without creating an account.
 * There are clearly marked demo buttons on the log in and sign up forms for easy access
 
-1. User Accounts
-Users can sign up for an account or sign in to an existing account.
-Users can also click a demo button for quick access to the site.
-2. Decks
+## Decks
+
+
 Users can create decks to hold flashcards.
 Users can edit and delete their decks.
 Users can view decks created by other users that are marked 'viewable.'
