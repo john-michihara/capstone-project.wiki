@@ -44,5 +44,8 @@ Deletes a specific deck.
 `GET /deck/:id/ratings`\
 Returns all rating objects for a specific deck.
 
-`POST /ratings/:id`
+`POST /deck/:id/ratings`\
+Create a rating for a specific deck.
+
+`PUT /ratings/:id`\
 Edit a specific rating.
