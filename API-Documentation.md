@@ -28,8 +28,8 @@ Updates a specific deck.
 Deletes a specific deck.
 
 ## Flashcards
-`GET /cards`\
-Returns a list of all card objects.
+`GET decks/:id/cards`\
+Returns a list of all card objects in a specific deck.
 
 `POST /cards`\
 Creates a new card.
