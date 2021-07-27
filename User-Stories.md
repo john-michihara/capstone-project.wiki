@@ -18,11 +18,11 @@
 * There are fields to give the newly created deck a title and description
 * There is an option to make the deck visible to all users
 ### As a user, I can edit or delete my decks.
-* There is an edit button on `/decks/:id` that allows the user to change a deck's details
-* There is a delete button on `/decks/:id` that deletes a user's deck and contained flashcards
+* There is an edit button on the `/decks/:id` page that directs the user to `/decks/:id/edit` to allow the user to change a deck's details
+* There is a delete button on the `/decks/:id` page that directs the user to `/decks/:id/edit` to delete a user's deck and contained flashcards
 * There is a prompt to verify if the user would like to proceed with the deletion
 ### As a user, I can view decks created by others so that I can add the decks to my collection.
-* There is a page (or search result page) to view public decks
+* There is a page at `/decks` (or search result page at `/search`) at to view public decks
 * There is a button that allows the user to add the public deck to their personal collection
 * Decks that are marked private will not be shown on the public decks page
 ### As a user, I can view the decks I have created and also decks that I have added to my collection.
@@ -34,13 +34,13 @@
 
 ## Flashcards
 ### As a user, I can create flashcards within a deck so that I can quiz myself.
-* There is a clear form for creating flashcards; each flashcard will have a field for the front content and a field for the back content
+* There is a clear form at `/decks/:id` for creating flashcards; each flashcard will have a field for the front content and a field for the back content
 * There is a button to add an optional image (url) to the flashcard
 * The form will start with several empty flashcards, but there is also a button to add another flashcard to the deck
 ### As a user, I can edit and delete flashcards.
-* There is an edit button that allows the user to edit a flashcards content
-* There is an edit button during the quiz mode that allows the user to edit a flashcard while studying
-* There is a delete button that allows the user to delete an unwanted flashcard
+* There is an edit button on the `decks/:id` page that allows the user to edit a flashcard's content with a form on `decks/:id/edit`
+* There is an edit button page during the quiz mode that allows the user to edit a flashcard while studying
+* There is a delete button on the `decks/:id` that allows the user to delete an unwanted flashcard
 ### As a user, I can view all of the flashcards in a deck.
 * The flashcards of a deck can be viewed in the deck's specific page
 ### As a user, I can quiz myself by viewing the flashcards of a deck sequentially and "flipping" the cards to see both the front and back content
