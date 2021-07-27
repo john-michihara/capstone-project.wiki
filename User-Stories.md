@@ -13,6 +13,8 @@
 ### As a user, I can click a demo button so that I can access the site quickly without creating an account.
 * There are clearly marked demo buttons on the log in and sign up forms for easy access
 
+***
+
 ## Decks
 
 ### As a user, I can create decks so that I can organize my flashcards.
@@ -31,8 +33,11 @@
 * Decks that are marked private will not be shown on the public decks page
 
 ### As a user, I can view the decks I have created and also decks that I have added to my collection.
-* 
+* There is a button in the navigation bar that shows recently created or added decks in a dropdown
+* There is a button in the dropdown that directs a user to a page with all of their created decks
+* Decks that have been added to the collection will also appear at that page
 
+***
 
 3. Flashcards
 Users can create flashcards within a deck.
