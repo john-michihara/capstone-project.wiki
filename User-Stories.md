@@ -51,10 +51,13 @@
 
 ***
 
-4. Reviews
-Users can give a rating (1 - 5) for public decks.
-Users can view current ratings for public decks.
-Users can edit and delete their reviews.
+## Reviews
+### As a user, I can see the rating score of a deck to determine how popular a certain deck is.
+* There is a rating section in a specific deck page that display the average rating score and the number of ratings
+### As a user, I can give one rating to a public deck so that I can contribute to the deck's overall rating.
+* There is a "Leave a rating" link that allows the user to indicate how many stars (1 - 5) to give a public deck
+* Users can update their rating by clicking the "Update your rating link" in the public deck page
+
 5. Search
 Users can search for public decks by title and description.
 Users can click decks from search result to be redirected to deck's page.
