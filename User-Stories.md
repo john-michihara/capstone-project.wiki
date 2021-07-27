@@ -58,6 +58,10 @@
 * There is a "Leave a rating" link that allows the user to indicate how many stars (1 - 5) to give a public deck
 * Users can update their rating by clicking the "Update your rating link" in the public deck page
 
-5. Search
-Users can search for public decks by title and description.
-Users can click decks from search result to be redirected to deck's page.
+***
+
+## Search
+### As a user, I can search for public decks by title or description so that I can find decks to add to my collection.
+* There is a search bar in the navigation bar that allows the user to type a keyword for a search
+* Upon click, the user is redirected to a page with the search results that include the inputted keyword
+* The results are clickable and lead to the specific deck's page
