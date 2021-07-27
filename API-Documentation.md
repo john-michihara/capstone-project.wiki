@@ -13,4 +13,26 @@ Returns the new user object if the user provided all the required information to
 
 ## Decks
 `GET /decks`\
-Returns the a list of all deck objects
+Returns a list of all deck objects.
+
+`POST /decks`\
+Creates a new deck.
+
+`PUT /decks/:id`\
+Updates a specific deck.
+
+`DELETE /decks/:id`\
+Deletes a specific deck.
+
+## Flashcards
+`GET /cards`\
+Returns a list of all card objects.
+
+`POST /cards`\
+Creates a new card.
+
+`PUT /cards/:id`\
+Updates a specific card.
+
+`DELETE /cards/:id`\
+Deletes a specific deck.
