@@ -1,6 +1,6 @@
 ## User Accounts
 ### As a user, I can sign up for an account so that I can access the site's features.
-* There is a sign up form with fields for email and password that are clearly labelled
+* There is a sign up form at `/signup` with fields for email and password that are clearly labelled
 * There are fields to confirm the inputted email and password to make sure the user's information is correct
 * There are error validations to inform the user of any sign up issues
 ### As a user, I can log in to the site if I have an existing account.
