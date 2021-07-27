@@ -1,37 +1,30 @@
 ## User Accounts
-
 ### As a user, I can sign up for an account so that I can access the site's features.
 * There is a sign up form with fields for email and password that are clearly labelled
 * There are fields to confirm the inputted email and password to make sure the user's information is correct
 * There are error validations to inform the user of any sign up issues
-
 ### As a user, I can log in to the site if I have an existing account.
 * There is a log in form with inputs for email and password
 * There are error validations to inform the user of any log in issues
 * The validations do not specify if the error occurred due to the email or password field
-
 ### As a user, I can click a demo button so that I can access the site quickly without creating an account.
 * There are clearly marked demo buttons on the log in and sign up forms for easy access
 
 ***
 
 ## Decks
-
 ### As a user, I can create decks so that I can organize my flashcards.
 * There is a button in the navigation bar that creates a deck
 * There are fields to give the newly created deck a title and description
 * There is an option to make the deck visible to all users
-
 ### As a user, I can edit or delete my decks.
 * There is an edit button that allows the user to change a deck's details
 * There is a delete button that deletes a user's deck and contained flashcards
 * There is a prompt to verify if the user would like to proceed with the deletion
-
 ### As a user, I can view decks created by others so that I can add the decks to my collection.
 * There is a page (or search result page) to view public decks
 * There is a button that allows the user to add the public deck to their personal collection
 * Decks that are marked private will not be shown on the public decks page
-
 ### As a user, I can view the decks I have created and also decks that I have added to my collection.
 * There is a button in the navigation bar that shows recently created or added decks in a dropdown
 * There is a button in the dropdown that directs a user to a page with all of their created decks
@@ -39,7 +32,12 @@
 
 ***
 
-3. Flashcards
+## Flashcards
+### As a user, I can create flashcards within a deck so that I can quiz myself.
+* There is a clear form for creating flashcards; each flashcard will have a field for the front content and a field for the back content
+* There is a button to add an optional image (url) to the flashcard
+* The form will start with several empty flashcards, but there is also a button to add another flashcard to the deck
+
 Users can create flashcards within a deck.
 Users can edit and delete their flashcards.
 Users can view the cards to quiz themselves:
