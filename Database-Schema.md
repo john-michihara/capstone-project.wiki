@@ -5,7 +5,7 @@
 | username | string(30) | not null, unique |
 | email | string(254) | not null, unique |
 | hashedPassword | string | not null |
-| profileUrl | string | |
+| profileUrl | string(2048) | |
 
 ## `folders`
 | column name | data type | details |
