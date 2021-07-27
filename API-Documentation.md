@@ -15,6 +15,9 @@ Returns the new user object if the user provided all the required information to
 `GET /decks`\
 Returns a list of all deck objects.
 
+`GET /decks/:id`\
+Returns a deck object for a specific deck.
+
 `POST /decks`\
 Creates a new deck.
 
@@ -36,3 +39,10 @@ Updates a specific card.
 
 `DELETE /cards/:id`\
 Deletes a specific deck.
+
+## Ratings
+`GET /deck/:id/ratings`\
+Returns all rating objects for a specific deck.
+
+`POST /ratings/:id`
+Edit a specific rating.
