@@ -21,6 +21,7 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | title | string(60) | not null |
+| description | string(135) | |
 | public | boolean | not null |
 | creatorId | integer | not null |
 | folderId | integer | |
