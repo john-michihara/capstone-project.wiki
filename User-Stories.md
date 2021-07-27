@@ -42,7 +42,7 @@
 * There is an edit button page during the quiz mode at `decks/:id/quiz` that allows a user to edit a flashcard while studying
 * There is a delete button on the `decks/:id/edit` form that allows a user to delete an unwanted flashcard
 ### As a user, I can view all of the flashcards in a deck.
-* The flashcards of a deck can be viewed in the deck's specific page at `/decks/:id` and at the edit page `/decks/:id/edit`
+* The flashcards of a deck can be viewed in the deck's specific page at `/decks/:id` and in the edit page at `/decks/:id/edit`
 ### As a user, I can quiz myself by viewing the flashcards of a deck sequentially and "flipping" the cards to see both the front and back content
 * There is a button on the `/decks/:id` page that directs a user to `/decks/:id/quiz` and starts the quiz mode
 * There is a button on the `/decks/:id/quiz` page that reveals the back content of a card after showing the front content
