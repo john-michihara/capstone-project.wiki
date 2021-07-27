@@ -4,7 +4,7 @@
 * There are fields to confirm the inputted email and password to make sure the user's information is correct
 * There are error validations to inform the user of any sign up issues
 ### As a user, I can log in to the site if I have an existing account.
-* There is a log in form with inputs for email and password
+* There is a log in form at `/login` with inputs for email and password
 * There are error validations to inform the user of any log in issues
 * The validations do not specify if the error occurred due to the email or password field
 ### As a user, I can click a demo button so that I can access the site quickly without creating an account.
