@@ -53,7 +53,7 @@
 
 ## Reviews
 ### As a user, I can see the rating score of a deck to determine how popular a certain deck is.
-* There is a rating section in a specific deck page that display the average rating score and the number of ratings
+* There is a rating section on a specific deck page at `/decks/:id` that displays the average rating score and the number of ratings
 ### As a user, I can give one rating to a public deck so that I can contribute to the deck's overall rating.
 * There is a "Leave a rating" link that allows the user to indicate how many stars (1 - 5) to give a public deck
 * Users can update their rating by clicking the "Update your rating link" in the public deck page
@@ -63,5 +63,5 @@
 ## Search
 ### As a user, I can search for public decks by title or description so that I can find decks to add to my collection.
 * There is a search bar in the navigation bar that allows the user to type a keyword for a search
-* Upon click, the user is redirected to a page with the search results that include the inputted keyword
+* Upon click, the user is redirected to `/search` where the search results that include the inputted keyword are displayed
 * The results are clickable and lead to the specific deck's page
