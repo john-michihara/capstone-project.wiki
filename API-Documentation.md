@@ -49,3 +49,7 @@ Create a rating for a specific deck.
 
 `PUT /ratings/:id`\
 Edit a specific rating.
+
+## Search
+`POST /search`
+Returns all decks that match the inputted value.
