@@ -19,7 +19,7 @@
   - Read the front content of a card
   - Think of the answer
   - Flip the card to check the answer
-  - Click a button to indicate how well user answered
+  - Click a button to indicate how well they answered
 
 ## 4. Reviews
 
