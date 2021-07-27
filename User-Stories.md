@@ -41,13 +41,16 @@
 * There is an edit button that allows the user to edit a flashcards content
 * There is an edit button during the quiz mode that allows the user to edit a flashcard while studying
 * There is a delete button that allows the user to delete an unwanted flashcard
+### As a user, I can view all of the flashcards in a deck.
+* The flashcards of a deck can be viewed in the deck's specific page
+### As a user, I can quiz myself by viewing the flashcards of a deck sequentially and "flipping" the cards to see both the front and back content
+* There is a button that starts the quiz mode and displays the cards one-by-one
+* There is a button that reveals the back content of a card after showing the front content
+* There are progress buttons that a user can press to indicate how well the flashcard was answered
+* The progress buttons will also continue the quiz mode by showing the next flashcard
 
-Users can edit and delete their flashcards.
-Users can view the cards to quiz themselves:
-Read the front content of a card
-Think of the answer
-Flip the card to check the answer
-Click a button to indicate how well user answered
+***
+
 4. Reviews
 Users can give a rating (1 - 5) for public decks.
 Users can view current ratings for public decks.
