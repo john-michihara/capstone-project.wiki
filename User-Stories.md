@@ -18,11 +18,11 @@
 * There are fields to give the newly created deck a title and description
 * There is an option to make the deck visible to all users
 ### As a user, I can edit or delete my decks.
-* There is an edit button on the `/decks/:id` page that directs the user to `/decks/:id/edit` to allow the user to change a deck's details
-* There is a delete button on the `/decks/:id` page that directs the user to `/decks/:id/edit` to delete a user's deck and contained flashcards
+* There is an edit button on the `/decks/:id` page that directs theauser to `/decks/:id/edit` to allow the user to change a deck's details
+* There is a delete button on the `/decks/:id` page that allows a user to delete a deck and its contained flashcards
 * There is a prompt to verify if the user would like to proceed with the deletion
 ### As a user, I can view decks created by others so that I can add the decks to my collection.
-* There is a page at `/decks` (or search result page at `/search`) at to view public decks
+* There is a page at `/decks` (or search result page at `/search`) to view public decks
 * There is a button that allows the user to add the public deck to their personal collection
 * Decks that are marked private will not be shown on the public decks page
 ### As a user, I can view the decks I have created and also decks that I have added to my collection.
