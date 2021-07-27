@@ -37,8 +37,11 @@
 * There is a clear form for creating flashcards; each flashcard will have a field for the front content and a field for the back content
 * There is a button to add an optional image (url) to the flashcard
 * The form will start with several empty flashcards, but there is also a button to add another flashcard to the deck
+### As a user, I can edit and delete flashcards.
+* There is an edit button that allows the user to edit a flashcards content
+* There is an edit button during the quiz mode that allows the user to edit a flashcard while studying
+* There is a delete button that allows the user to delete an unwanted flashcard
 
-Users can create flashcards within a deck.
 Users can edit and delete their flashcards.
 Users can view the cards to quiz themselves:
 Read the front content of a card
